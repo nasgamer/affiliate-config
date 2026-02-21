@@ -1,0 +1,34 @@
+{
+  "height-boost": {
+    "sections": [
+      {
+        "sectionId": "insole",
+        "title": "シークレットインソール",
+        "buttons": [
+          { "title": "シークレットインソール 3cm 男性用", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "シークレットインソール 3cm 男性用", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "leg-hair": {
+    "sections": [
+      {
+        "sectionId": "leg-hair-removal",
+        "title": "除毛クリーム",
+        "buttons": [
+          { "title": "脚用除毛クリーム 低刺激", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "脚用除毛クリーム 低刺激", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "razor",
+        "title": "カミソリ",
+        "buttons": [
+          { "title": "ボディ用カミソリ 替刃付き", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  }
+}

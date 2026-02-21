@@ -1,0 +1,255 @@
+{
+  "mouth-care": {
+    "sections": [
+      {
+        "sectionId": "floss",
+        "title": "フロス",
+        "buttons": [
+          { "title": "初心者向けデンタルフロス", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "初心者向けデンタルフロス", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "tongue-brush",
+        "title": "舌ブラシ",
+        "buttons": [
+          { "title": "舌ブラシ やわらかタイプ", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "mouthwash",
+        "title": "マウスウォッシュ",
+        "buttons": [
+          { "title": "低刺激マウスウォッシュ", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "低刺激マウスウォッシュ", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "hair-style": {
+    "sections": [
+      {
+        "sectionId": "shampoo",
+        "title": "シャンプー",
+        "buttons": [
+          { "title": "メンズスカルプシャンプー", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズスカルプシャンプー", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "hair-set": {
+    "sections": [
+      {
+        "sectionId": "wax",
+        "title": "ワックス",
+        "buttons": [
+          { "title": "ナチュラル系ヘアワックス", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "ナチュラル系ヘアワックス", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "spray",
+        "title": "ヘアスプレー",
+        "buttons": [
+          { "title": "キープ力強めヘアスプレー", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "eyebrow": {
+    "sections": [
+      {
+        "sectionId": "eyebrow-pen",
+        "title": "眉ペン",
+        "buttons": [
+          { "title": "メンズ眉ペン 自然な仕上がり", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズ眉ペン 自然な仕上がり", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "eyebrow-gel",
+        "title": "眉マスカラ",
+        "buttons": [
+          { "title": "眉マスカラ ブラウン", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "double-eyelid": {
+    "sections": [
+      {
+        "sectionId": "eyelid-tape",
+        "title": "アイテープ",
+        "buttons": [
+          { "title": "メンズアイテープ 自然な二重", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズアイテープ 自然な二重", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "orthodontics": {
+    "sections": [
+      {
+        "sectionId": "electric-toothbrush",
+        "title": "電動歯ブラシ",
+        "buttons": [
+          { "title": "音波電動歯ブラシ エントリー", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "音波電動歯ブラシ エントリー", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "aga": {
+    "sections": [
+      {
+        "sectionId": "hair-growth-shampoo",
+        "title": "育毛シャンプー",
+        "buttons": [
+          { "title": "スカルプD 薬用育毛シャンプー", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "スカルプD 薬用育毛シャンプー", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "hair-growth-tonic",
+        "title": "育毛剤",
+        "buttons": [
+          { "title": "薬用育毛トニック メンズ", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "mens-makeup": {
+    "sections": [
+      {
+        "sectionId": "bb-cream",
+        "title": "BBクリーム",
+        "buttons": [
+          { "title": "メンズBBクリーム 自然なカバー", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズBBクリーム 自然なカバー", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "concealer",
+        "title": "コンシーラー",
+        "buttons": [
+          { "title": "メンズ用コンシーラー クマ・ニキビ跡", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "whitening": {
+    "sections": [
+      {
+        "sectionId": "whitening-toothpaste",
+        "title": "ホワイトニング歯磨き粉",
+        "buttons": [
+          { "title": "ホワイトニング歯磨き粉 研磨剤なし", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "ホワイトニング歯磨き粉 研磨剤なし", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "whitening-strip",
+        "title": "ホワイトニングジェル",
+        "buttons": [
+          { "title": "ホームホワイトニングジェル", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "beard-removal": {
+    "sections": [
+      {
+        "sectionId": "shaver",
+        "title": "電気シェーバー",
+        "buttons": [
+          { "title": "メンズ電気シェーバー 3枚刃", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズ電気シェーバー 3枚刃", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "shaving-gel",
+        "title": "シェービングジェル",
+        "buttons": [
+          { "title": "敏感肌用シェービングジェル", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "face-skincare": {
+    "sections": [
+      {
+        "sectionId": "face-wash",
+        "title": "洗顔料",
+        "buttons": [
+          { "title": "メンズ洗顔料 毛穴ケア", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズ洗顔料 毛穴ケア", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "moisturizer",
+        "title": "保湿",
+        "buttons": [
+          { "title": "オールインワン保湿ジェル メンズ", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "オールインワン保湿ジェル メンズ", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "nose-hair": {
+    "sections": [
+      {
+        "sectionId": "nose-trimmer",
+        "title": "鼻毛カッター",
+        "buttons": [
+          { "title": "静音鼻毛カッター 水洗いOK", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "静音鼻毛カッター 水洗いOK", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "lip-care": {
+    "sections": [
+      {
+        "sectionId": "lip-cream",
+        "title": "リップクリーム",
+        "buttons": [
+          { "title": "メンズリップクリーム 無香料", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズリップクリーム 無香料", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "contact-lens": {
+    "sections": [
+      {
+        "sectionId": "lens-case",
+        "title": "レンズケース",
+        "buttons": [
+          { "title": "コンタクトレンズケース シンプル", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "eye-drops",
+        "title": "目薬",
+        "buttons": [
+          { "title": "コンタクト用目薬 乾燥対策", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "コンタクト用目薬 乾燥対策", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "body-odor": {
+    "sections": [
+      {
+        "sectionId": "deodorant",
+        "title": "デオドラント",
+        "buttons": [
+          { "title": "メンズデオドラントスプレー 48h持続", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズデオドラントスプレー 48h持続", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "fabric-spray",
+        "title": "衣類の消臭",
+        "buttons": [
+          { "title": "ファブリックスプレー 無香料", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "ファブリックスプレー 無香料", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "body-shape": {
+    "sections": [
+      {
+        "sectionId": "protein",
+        "title": "プロテイン",
+        "buttons": [
+          { "title": "ホエイプロテイン チョコレート味", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "ホエイプロテイン チョコレート味", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "training-band",
+        "title": "トレーニング器具",
+        "buttons": [
+          { "title": "レジスタンスバンド 5本セット", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "simple-fashion": {
+    "sections": [
+      {
+        "sectionId": "white-tee",
+        "title": "Tシャツ",
+        "buttons": [
+          { "title": "シンプル白Tシャツ 厚手 クルーネック", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "シンプル白Tシャツ 厚手 クルーネック", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "chino-pants",
+        "title": "パンツ",
+        "buttons": [
+          { "title": "ベーシックチノパン スリムテーパード", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "ベーシックチノパン スリムテーパード", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "posture": {
+    "sections": [
+      {
+        "sectionId": "posture-corrector",
+        "title": "姿勢矯正サポーター",
+        "buttons": [
+          { "title": "姿勢矯正ベルト 男女兼用", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "姿勢矯正ベルト 男女兼用", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "yoga-mat",
+        "title": "ストレッチ用品",
+        "buttons": [
+          { "title": "ヨガマット 厚め 滑り止め", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "full-body-hair-removal": {
+    "sections": [
+      {
+        "sectionId": "hair-removal-cream",
+        "title": "除毛クリーム",
+        "buttons": [
+          { "title": "メンズ除毛クリーム 全身用", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズ除毛クリーム 全身用", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "ipl-device",
+        "title": "光脱毛器（家庭用）",
+        "buttons": [
+          { "title": "家庭用光美容器 メンズ対応", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  }
+}

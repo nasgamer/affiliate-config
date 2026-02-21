@@ -1,0 +1,21 @@
+{
+  "love-photo": {
+    "sections": [
+      {
+        "sectionId": "ring-light",
+        "title": "リングライト",
+        "buttons": [
+          { "title": "自撮りリングライト 三脚付き", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "自撮りリングライト 三脚付き", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "tripod",
+        "title": "スマホ三脚",
+        "buttons": [
+          { "title": "スマホ三脚スタンド Bluetooth付き", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  }
+}

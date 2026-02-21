@@ -1,0 +1,62 @@
+{
+  "perfume": {
+    "sections": [
+      {
+        "sectionId": "perfume-main",
+        "title": "香水",
+        "buttons": [
+          { "title": "メンズ香水 爽やか系 入門セット", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズ香水 爽やか系 入門セット", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "atomizer",
+        "title": "アトマイザー（携帯用）",
+        "buttons": [
+          { "title": "香水アトマイザー 漏れないタイプ", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "bag": {
+    "sections": [
+      {
+        "sectionId": "tote",
+        "title": "トートバッグ",
+        "buttons": [
+          { "title": "メンズトートバッグ A4対応 シンプル", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "メンズトートバッグ A4対応 シンプル", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "shoulder",
+        "title": "ショルダーバッグ",
+        "buttons": [
+          { "title": "ショルダーバッグ ミニ 斜めがけ", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "ショルダーバッグ ミニ 斜めがけ", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      }
+    ]
+  },
+
+  "wallet": {
+    "sections": [
+      {
+        "sectionId": "slim-wallet",
+        "title": "薄型財布",
+        "buttons": [
+          { "title": "薄型二つ折り財布 本革 メンズ", "store": "amazon", "url": "https://amzn.to/xxxxx" },
+          { "title": "薄型二つ折り財布 本革 メンズ", "store": "rakuten", "url": "https://item.rakuten.co.jp/xxxxx" }
+        ]
+      },
+      {
+        "sectionId": "money-clip",
+        "title": "マネークリップ",
+        "buttons": [
+          { "title": "マネークリップ カード収納あり", "store": "amazon", "url": "https://amzn.to/xxxxx" }
+        ]
+      }
+    ]
+  }
+}
